@@ -1,0 +1,61 @@
+html,
+body {
+	height: 100%;
+	margin: 0;
+	overflow: hidden;
+}
+
+body {
+	background-color: black;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.calculator {
+	width: 320px;
+}
+
+#screen {
+	background-color: black;
+	height: 150px;
+	width: 90%;
+	border: none;
+	outline: none;
+	caret-color: brown;
+	font-size: 50px;
+	text-align: right;
+	margin-bottom: 5px;
+}
+
+
+button {
+	width: 60px;
+	height: 60px;
+	border-radius: 50%;
+	border: none;
+	color: white;
+	font-weight: bold;
+	font-size: 20px;
+	margin: 5px 5px;
+}
+
+.btn {
+	background-color: #1a1a1a;
+}
+
+.btn:hover {
+	background-color: #262626;
+}
+
+.btn2 {
+	background-color: #262626;
+}
+
+.btn2:hover {
+	background-color: #333333;
+}
+
+#equal {
+	background-color: #98725B;
+}
